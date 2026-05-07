@@ -1,0 +1,19 @@
+name: Tool route help
+description: Ask for help adapting a tool route or smoke-test prompt.
+title: "Tool route help: "
+labels: ["question", "tool-routing"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Goal
+      description: What tool route or smoke test are you trying to prepare?
+    validations:
+      required: true
+  - type: textarea
+    id: config
+    attributes:
+      label: Sanitized config
+      description: Paste only placeholder keys and non-sensitive route names.
+    validations:
+      required: false

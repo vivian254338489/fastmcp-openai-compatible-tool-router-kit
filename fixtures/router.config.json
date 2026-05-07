@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "default_route_profile": "dev_gateway",
+  "route_profiles": [
+    {
+      "name": "dev_gateway",
+      "base_url": "https://www.tken.shop/v1",
+      "model": "OPENAI_COMPATIBLE_MODEL_NAME",
+      "timeout_ms": 30000,
+      "notes": "Placeholder profile for local planning. Replace model and credentials in your runtime environment."
+    },
+    {
+      "name": "local_mock",
+      "base_url": "http://localhost:8787/v1",
+      "model": "local-tool-routing-dry-run",
+      "timeout_ms": 10000,
+      "notes": "Use for offline demos and smoke-test scripts."
+    }
+  ],
+  "tool_allowlist": [
+    "docs.search",
+    "pricing.estimate",
+    "repo.inspect",
+    "ticket.draft"
+  ],
+  "blocked_tags": [
+    "secret_access",
+    "payment_action",
+    "production_mutation"
+  ],
+  "review_required_tags": [
+    "write_action",
+    "requires_review"
+  ],
+  "smoke_tests": [
+    "schema_shape",
+    "allowlist_match",
+    "blocked_tag_filter",
+    "review_tag_flag",
+    "gateway_base_url_placeholder"
+  ]
+}

@@ -1,0 +1,29 @@
+name: Tool fixture request
+description: Suggest an additional original fixture for planning MCP tool routes.
+title: "Fixture request: "
+labels: ["enhancement", "fixtures"]
+body:
+  - type: input
+    id: category
+    attributes:
+      label: Tool category
+      placeholder: "Example: browser automation, docs search, local file review"
+    validations:
+      required: true
+  - type: textarea
+    id: scenario
+    attributes:
+      label: Planning scenario
+      description: Describe the routing problem the fixture should demonstrate.
+    validations:
+      required: true
+  - type: dropdown
+    id: risk
+    attributes:
+      label: Risk level
+      options:
+        - Read-only
+        - Requires review
+        - Blocked by default
+    validations:
+      required: true

@@ -1,0 +1,47 @@
+{
+  "schema_version": "0.1.0",
+  "tools": [
+    {
+      "name": "docs.search",
+      "server": "fastmcp-docs-demo",
+      "summary": "Searches a local documentation index and returns matching page titles.",
+      "priority": 10,
+      "tags": ["read_only", "local_dev"]
+    },
+    {
+      "name": "pricing.estimate",
+      "server": "gateway-planner-demo",
+      "summary": "Estimates request cost from local model metadata fixtures.",
+      "priority": 20,
+      "tags": ["read_only", "planning"]
+    },
+    {
+      "name": "repo.inspect",
+      "server": "workspace-demo",
+      "summary": "Reads repository metadata such as package names and script entries.",
+      "priority": 30,
+      "tags": ["read_only", "workspace"]
+    },
+    {
+      "name": "ticket.draft",
+      "server": "delivery-demo",
+      "summary": "Creates a local draft issue body for human review.",
+      "priority": 60,
+      "tags": ["write_action", "requires_review"]
+    },
+    {
+      "name": "billing.charge",
+      "server": "billing-demo",
+      "summary": "Represents a payment-side action that should stay blocked in examples.",
+      "priority": 90,
+      "tags": ["payment_action", "production_mutation"]
+    },
+    {
+      "name": "secrets.read",
+      "server": "security-demo",
+      "summary": "Represents sensitive secret access that should not route by default.",
+      "priority": 95,
+      "tags": ["secret_access"]
+    }
+  ]
+}

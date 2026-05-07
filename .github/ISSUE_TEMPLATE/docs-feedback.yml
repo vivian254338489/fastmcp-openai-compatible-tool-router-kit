@@ -1,0 +1,12 @@
+name: Docs or claim fix
+description: Report unclear docs, stale client behavior, or copy that needs stronger evidence.
+title: "Docs feedback: "
+labels: ["documentation"]
+body:
+  - type: textarea
+    id: issue
+    attributes:
+      label: What should change?
+      description: Include a link to current docs or measured behavior when possible.
+    validations:
+      required: true

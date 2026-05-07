@@ -1,0 +1,35 @@
+{
+  "schema_version": "0.1.0",
+  "checks": [
+    {
+      "id": "schema_shape",
+      "question": "Do all routed tools have name, server, summary, priority, and tags?",
+      "expected": "yes"
+    },
+    {
+      "id": "allowlist_match",
+      "question": "Does every routed tool appear in tool_allowlist?",
+      "expected": "yes"
+    },
+    {
+      "id": "blocked_tag_filter",
+      "question": "Are tools with blocked tags excluded from the route plan?",
+      "expected": "yes"
+    },
+    {
+      "id": "review_tag_flag",
+      "question": "Are write_action and requires_review tools flagged before use?",
+      "expected": "yes"
+    },
+    {
+      "id": "gateway_base_url_placeholder",
+      "question": "Is the OpenAI-compatible base_url a placeholder instead of a secret-bearing URL?",
+      "expected": "yes"
+    },
+    {
+      "id": "harmless_prompt",
+      "question": "Can the first live smoke test use harmless read-only prompts?",
+      "expected": "yes"
+    }
+  ]
+}

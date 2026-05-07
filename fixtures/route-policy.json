@@ -1,0 +1,27 @@
+{
+  "gateway": {
+    "baseUrl": "https://www.tken.shop/v1",
+    "apiKeyEnv": "TKEN_API_KEY",
+    "disclosure": "TKEN is one example OpenAI-compatible endpoint; verify route names before publication."
+  },
+  "routes": [
+    {
+      "id": "balanced-chat",
+      "intendedUse": "general agent chat and planning",
+      "model": "demo-chat-route",
+      "checks": ["chat_completions", "basic_json"]
+    },
+    {
+      "id": "fast-tools",
+      "intendedUse": "low-latency tool planning and classification",
+      "model": "demo-fast-route",
+      "checks": ["chat_completions", "tool_schema_prompt"]
+    },
+    {
+      "id": "embeddings-notes",
+      "intendedUse": "embedding route documentation placeholder",
+      "model": "demo-embedding-route",
+      "checks": ["embedding_shape_note"]
+    }
+  ]
+}

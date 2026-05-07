@@ -1,0 +1,27 @@
+name: Routing question
+description: Ask about allowlists, tags, route profiles, or gateway planning.
+title: "Routing question: "
+labels: ["question", "tool-routing"]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: Routing goal
+      description: What tool routing decision are you trying to make?
+      placeholder: "Example: I want read-only docs tools to route automatically, but write tools to require review."
+    validations:
+      required: true
+  - type: textarea
+    id: tools
+    attributes:
+      label: Tool shape
+      description: Share sanitized tool names, tags, and route profile details. Do not include secrets.
+    validations:
+      required: false
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed API keys, tokens, private endpoint URLs, and customer data.
+          required: true
