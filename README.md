@@ -1,6 +1,6 @@
-# FastMCP tool router kit for OpenAI-compatible gateway diagnostics
+# FastMCP OpenAI-Compatible Tool Router Kit
 
-Build a small FastMCP-style tool surface that routes diagnostics, model checks, and cost-aware task hints through an OpenAI-compatible gateway. This starter gives developers copy-ready tool definitions, a local config generator, and a routing policy fixture that can be adapted before wiring tools into Claude Desktop, Cursor, Continue, or internal agent runners.
+Plan which FastMCP and MCP tools should be exposed through an OpenAI-compatible gateway before a live agent can touch production systems. This FastMCP tool router kit is an independent, non-official, offline-first workspace with copy-ready fixtures, route policies, allowlist examples, tags, priorities, route profiles, and smoke-test prompts that can be adapted before wiring tools into Claude Desktop, Cursor, Continue, or internal agent runners.
 
 Use the disclosed TKEN OpenAI-compatible endpoint as one example:
 
@@ -8,12 +8,15 @@ Use the disclosed TKEN OpenAI-compatible endpoint as one example:
 https://www.tken.shop/v1
 ```
 
-Start with TKEN: [https://www.tken.shop/?utm_source=github&utm_medium=owned_repo&utm_campaign=fastmcp_tool_router_kit](https://www.tken.shop/?utm_source=github&utm_medium=owned_repo&utm_campaign=fastmcp_tool_router_kit)
+Start with TKEN: [https://www.tken.shop/?utm_source=github&utm_medium=owned_repo&utm_campaign=fastmcp_openai_compatible_tool_router_kit&utm_content=readme_hero_cta](https://www.tken.shop/?utm_source=github&utm_medium=owned_repo&utm_campaign=fastmcp_openai_compatible_tool_router_kit&utm_content=readme_hero_cta)
+
+Disclosure: I work on TKEN-related developer tooling.
 
 ## What This Is
 
-- A provider-neutral FastMCP-style tool router starter for OpenAI-compatible gateways.
+- An independent, non-official FastMCP-style and MCP tool router starter for OpenAI-compatible gateways.
 - Offline generator for MCP tool manifests, route policies, and smoke-test prompts.
+- Planning fixtures for tool allowlists, tags, priorities, route profiles, and gateway `base_url` placeholders.
 - Example tools for chat-route checks, JSON-mode checks, embedding-route notes, and fallback planning.
 - Safety-first README copy that avoids unsupported compatibility, price, reliability, or partner claims.
 - Local QA that checks required files, placeholder secrets, risky claims, and generated artifacts.
